@@ -1,0 +1,8 @@
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+python-multipart==0.0.17
+soundfile==0.12.1
+numpy<2
+torch>=2.2
+faster-whisper==1.1.0
+git+https://github.com/huggingface/parler-tts.git

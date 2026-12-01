@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" width="800" height="1040" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="1040" fill="#ffffff"/>
+  <rect x="24" y="24" width="752" height="992" fill="none" stroke="#111111" stroke-width="2"/>
+
+  <text x="60" y="96" font-size="30" font-weight="bold" fill="#000000">SUNRISE HOSPITAL — SAMPLE PRESCRIPTION</text>
+  <line x1="60" y1="116" x2="740" y2="116" stroke="#111111" stroke-width="2"/>
+
+  <text x="60" y="162" font-size="24" fill="#000000">Patient: Priya Sharma    Date: 12-03-2025</text>
+  <text x="60" y="200" font-size="24" fill="#000000">Dr. Anil Rao, General Medicine</text>
+
+  <line x1="60" y1="232" x2="740" y2="232" stroke="#111111" stroke-width="1"/>
+
+  <text x="60" y="296" font-size="25" fill="#000000">1. Amoxicillin 500 mg - 1 tablet three times a day</text>
+  <text x="90" y="334" font-size="25" fill="#000000">after food - 5 days</text>
+
+  <text x="60" y="404" font-size="25" fill="#000000">2. Paracetamol 650 mg - 1 tablet after dinner - 3 days</text>
+
+  <text x="60" y="474" font-size="25" fill="#000000">3. Pantoprazole 40 mg - 1 tablet before food</text>
+  <text x="90" y="512" font-size="25" fill="#000000">in the morning - 5 days</text>
+
+  <line x1="60" y1="566" x2="740" y2="566" stroke="#111111" stroke-width="1"/>
+  <text x="60" y="614" font-size="24" fill="#000000">Review after 5 days.</text>
+
+  <text x="60" y="940" font-size="19" fill="#444444">SAMPLE DATA — not a real prescription. For demonstration only.</text>
+</svg>
